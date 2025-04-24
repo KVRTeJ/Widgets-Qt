@@ -1,6 +1,6 @@
 # Widgets-Qt - Go reconstruction
 
-[Original revision](https://github.com/KVRTeJ/Widgets-Qt/commit/b44208a4255abc6b808c15028507cbcedf2442ad)
+[Original revision](https://github.com/KVRTeJ/Widgets-Qt/commit/70491057054b24edd3b8efd26d2d580f0554c0d2)
 
 The author date is the original revision date. This later reconstruction approximates intermediate states.
 Qt and C++ implementation details are omitted. Some revisions share the same Go implementation.
